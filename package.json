@@ -1,0 +1,14 @@
+{
+  "name": "repro-msw-workerd-close-warning",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "@cloudflare/vitest-plugin": "1.13.2",
+    "@msw/cloudflare": "0.2.0",
+    "msw": "3.0.13",
+    "vitest": "5.1.2"
+  }
+}
